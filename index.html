@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>羽球暢打報名</title>
+</head>
+
+<body>
+
+<h2>羽球暢打報名表</h2>
+
+姓名<br>
+<input id="name"><br><br>
+
+電話<br>
+<input id="phone"><br><br>
+
+日期<br>
+<input type="date" id="date"><br><br>
+
+<button onclick="add()">送出</button>
+
+<h3>報名名單</h3>
+
+<ul id="list"></ul>
+
+<script>
+
+function add(){
+
+let name=document.getElementById("name").value
+let phone=document.getElementById("phone").value
+let date=document.getElementById("date").value
+
+let li=document.createElement("li")
+
+li.innerText=name+" "+phone+" "+date
+
+document.getElementById("list").appendChild(li)
+
+}
+
+</script>
+
+</body>
+</html>
